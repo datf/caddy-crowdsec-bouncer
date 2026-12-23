@@ -1,5 +1,8 @@
 name: Compatibility
 
+permissions:
+  contents: read
+
 # Builds Caddy with the bouncer alongside popular plugins that share (heavy)
 # dependencies with it. Go's minimal version selection forces the highest
 # required version of a shared dependency onto every module in a build, so a
